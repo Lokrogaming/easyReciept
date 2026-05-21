@@ -1,0 +1,26 @@
+<!Doctype html>
+<html>
+  <head>
+    <title>Test site</title>
+    <style>
+      body {padding: 10px}
+    </style>
+    <meta name="google" content="notranslate">
+  </head>
+  <body>
+    <script src="easyreciept.js" type="module"></script>
+    <script>
+      const config = {
+        "products": [
+          {id:"1", name:"Bread", price:"5", sale:false, taxId:"1"},
+          {id:"2", name:"Cake", price:"10.49", sale:false, taxId:"1"}
+          ],
+        "tax": [
+          { id: "1", value: "0.19", label: "MwSt" }
+          ],
+        "store": { name: "Sally's Bakery", "loc": "Alexander Platz, Berlin, Germany"}
+      };
+      
+    </script>
+  </body>
+</html>
